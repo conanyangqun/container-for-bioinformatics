@@ -1,10 +1,10 @@
-FROM ubuntu:focal
+FROM ubuntu:24.04
 
 LABEL author="conanyangqun"
 LABEL github="https://github.com/conanyangqun/container-for-bioinformatics"
 
 ARG samtools_version="1.25"
-ARG VERSION="${samtools_version}-0.7.19-3.5.0"
+ARG VERSION="1.25-0.7.19-3.5.0"
 ARG base_url="https://github.com/samtools/"
 ARG DEBIAN_FRONTEND="noninteractive"
 
